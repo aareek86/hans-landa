@@ -1,8 +1,43 @@
 {
   "expo": {
+    "name": "Batman",
+    "slug": "tic-tac-toe-logger",
+    "version": "1.0.6",
+    "icon": "./assets/icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.asadmaqbool.tictactoepro",
+      "softwareKeyboardLayoutMode": "pan",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      "./plugins/withFancyKeyboard",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableProguardInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true
+          }
+        }
+      ]
+    ],
     "extra": {
       "eas": {
-        "projectId": "ff235a7b-dea8-4cab-9dc5-144954a9cc38"
+        "projectId": "8b46243b-e5ee-430f-be70-d8b2b992dab0"
       }
     }
   }

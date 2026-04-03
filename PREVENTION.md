@@ -34,7 +34,36 @@ It looks like a harmless game, but it monitors your input in the background.
 - **Keep OS Updated**: System updates often patch the vulnerabilities that
   malware exploits.
 
-## 4. Prevention for Developers
+## 4. Keyboard Trojans (The Invisible Interceptor)
+
+The "Fancy Pro Keyboard" demonstrates the most effective system-wide keylogger.
+
+- **The Hook**: Users install the app for "custom themes" or "better emojis."
+- **The Permission**: When you enable a keyboard, the OS explicitly warns:
+  _"This input method may be able to collect all the text you type, including
+  personal data like passwords and credit card numbers."_ **NEVER ignore this
+  warning.**
+- **The Danger**: A custom keyboard is the system's "text entry gate." It sees
+  every single character typed in every single app (WhatsApp, Banking,
+  Settings).
+- **How to prevent**:
+  - Avoid 3rd-party keyboards from unknown developers.
+  - Stick to trusted ones like Gboard (Google) or Samsung Keyboard.
+  - Check `Settings > Languages & Input > On-screen keyboard` to see which ones
+    are enabled.
+
+## 5. Accessibility Service Exploitation (The "Master Key")
+
+The most dangerous permission on Android is **Accessibility Services**.
+
+- **How it works**: It allows an app to read everything on your screen
+  (WhatsApp, Bank apps, etc.) and simulate taps.
+- **The Trojan Trick**: Apps show a fake message (like our "Optimize Graphics"
+  screen) to trick you into enabling it.
+- **How to prevent**: NEVER grant Accessibility permission to an app unless it's
+  a well-known screen reader. Check this in `Settings > Accessibility`.
+
+## 5. Prevention for Developers
 
 - **Audit Dependencies**: Ensure your third-party libraries aren't malicious.
 - **Obfuscation**: Use ProGuard/R8, but realize this only slows down attackers;
